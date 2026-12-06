@@ -1,0 +1,1 @@
+Write a Python program to print a right-angled star triangle pattern of N rows. Get the number of rows from the user as input. Use nested loops to print the stars ("*"). Add a comment on every line of the code explaining its purpose. Keep the program simple and beginner-friendly, and show the sample output.
